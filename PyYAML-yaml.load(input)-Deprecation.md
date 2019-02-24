@@ -61,6 +61,6 @@ yaml.warnings({'YAMLLoadWarning': False})
 
 #### Footnotes
 
-This page will be kept up to date with the latest information and the `load()` deprecation, usage and warnings.
+This page will be kept up to date with the latest information about the `load()` deprecation, usage and warnings.
 
 The warning messages point to https://msg.pyyaml.org/load, which in turn should redirect you to here.
