@@ -1,4 +1,4 @@
-This page explains the PyYAML 5.1 deprecation of the plain `yaml.load(input)` function.
+This page explains the PyYAML 5.1 deprecation of the plain `yaml.load(input)` function. See [Footnotes](#footnotes)
 
 Use of PyYAML's `yaml.load` function **without specifying the `Loader=...` parameter**, has been deprecated.
 In PyYAML version 5.1, you will get a warning, but the function will still work. See [How to Disable the Warning](#how-to-disable-the-warning) below.
@@ -23,7 +23,9 @@ The `load` function was also made **much** safer by disallowing the execution of
 
 ## How to Disable the Warning
 
-The best way to stop getting this warning, is to specify the `Loader=` argument like so:
+If you are simply using Python software that issues the "load() deprecation" warning, you should notify the authors of that software about it, so they can make and release the proper adjustments. One way to control/disable the warning is with the `PYTHONWARNINGS` environment variable. You can read about it [here](https://docs.python.org/3/using/cmdline.html#envvar-PYTHONWARNINGS).
+
+If you are the author/maintainer of the Python code that is triggering the warning, the best way to stop getting the warning is to specify the `Loader=` argument like so:
 ```
 yaml.load(input, Loader=yaml.FullLoader)
 ```
@@ -52,7 +54,13 @@ You may also use one of the shortcut "sugar" methods:
 * `yaml.full_load`
 * `yaml.unsafe_load`
 
-If you are getting warnings from modules using PyYAML that you cannot control, first make sure that their usage is safe for your application. Then you can "globally" disable the warning with:
+If you are the author/maintainer of software that uses third party modules that trigger this warning, first make sure that their usage is safe for your application. Make sure they are aware of the warning. Then you can "globally" disable the warning with:
 ```
 yaml.warnings({'YAMLLoadWarning': False})
 ```
+
+#### Footnotes
+
+This page will be kept up to date with the latest information and the `load()` deprecation, usage and warnings.
+
+The warning messages point to https://msg.pyyaml.org/load, which in turn should redirect you to here.
