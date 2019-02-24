@@ -14,7 +14,7 @@ PyYAML's `load` function has been unsafe since the first release in May 2006. It
 
 Last year a [CVE](https://nvd.nist.gov/vuln/detail/CVE-2017-18342) was filed against PyYAML because it was capable of being exploited on untrusted input using the `load` function, even though PyYAML was intentionally designed and documented to work that way from the start. The CVE seems to suggest that `load` should use `safe_load` by default. Since `safe_load` only handles a subset of YAML, and PyYAML has been a very popular Python package for over a decade, this change is not feasible.
 
-YAML is cross-programming language, data *serialization* language. PyYAML is an implementation of YAML that provides human friendly (plain text) data serialization for Python. Pickle is Python's native (binary) data serialization format. Pickle is also unsafe, and [documented loudly](https://docs.python.org/3/library/pickle.html) as such. The author of PyYAML intentionally made it Pickle compatible.
+YAML is cross-programming language, ***data serialization*** language. PyYAML is an implementation of YAML that provides human friendly (plain text) data serialization for Python. Pickle is Python's native (binary) data serialization format. Pickle is also unsafe, and [documented loudly](https://docs.python.org/3/library/pickle.html) as such. The author of PyYAML intentionally made it Pickle compatible.
 
 Since `load` cannot break backwards compatability to call `safe_load`, the maintainers of PyYAML decided to simply deprecate the plain usage of `load`, and require that the user intentionally declare the Loader they desired. There are 4 loaders to choose from. See Below...
 
