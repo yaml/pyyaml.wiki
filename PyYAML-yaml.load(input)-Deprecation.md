@@ -1,4 +1,4 @@
-This page explains the PyYAML 5.1 deprecation of the plain `yaml.load(input)` function. See [Footnotes].(#footnotes)
+This page explains the PyYAML 5.1 deprecation of the plain `yaml.load(input)` function. See [Footnotes](#footnotes).
 
 Use of PyYAML's `yaml.load` function **without specifying the `Loader=...` parameter**, has been deprecated.
 In PyYAML version 5.1, you will get a warning, but the function will still work. See [How to Disable the Warning](#how-to-disable-the-warning) below.
