@@ -23,7 +23,12 @@ The `load` function was also made **much** safer by disallowing the execution of
 
 ## How to Disable the Warning
 
-If you are simply using Python software that issues the "load() deprecation" warning, you should notify the authors of that software about it, so they can make and release the proper adjustments. One way to control/disable the warning is with the `PYTHONWARNINGS` environment variable. You can read about it [here](https://docs.python.org/3/using/cmdline.html#envvar-PYTHONWARNINGS).
+If you are simply using Python software that issues the "load() deprecation" warning, you should notify the authors of that software about it, so they can make and release the proper adjustments. One way to control/disable the warning is with the `PYTHONWARNINGS` environment variable:
+```
+PYTHONWARNINGS=ignore::yaml.YAMLLoadWarning
+```
+
+You can read more about `PYTHONWARNINGS` [here](https://docs.python.org/3/using/cmdline.html#envvar-PYTHONWARNINGS).
 
 If you are the author/maintainer of the Python code that is triggering the warning, the best way to stop getting the warning is to specify the `Loader=` argument like so:
 ```
