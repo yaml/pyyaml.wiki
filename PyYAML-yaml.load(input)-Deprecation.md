@@ -1,9 +1,9 @@
-This page explains the PyYAML 5.1 deprecation of the plain `yaml.load(input)` function. See [Footnotes](#footnotes).
+This page explains the PyYAML 5.1+ deprecation of the plain `yaml.load(input)` function. See [Footnotes](#footnotes).
 
 Use of PyYAML's `yaml.load` function **without specifying the `Loader=...` parameter**, has been deprecated.
-In PyYAML version 5.1, you will get a warning, but the function will still work. See [How to Disable the Warning](#how-to-disable-the-warning) below.
+In PyYAML version 5.1+, you will get a warning, but the function will still work. See [How to Disable the Warning](#how-to-disable-the-warning) below.
 
-Before PyYAML 5.1, the `PyYAML.load` function could be easily exploited to call any Python function. That means it could call any system command using `os.system()`. Here is a trivial example:
+Before PyYAML 5.1+, the `PyYAML.load` function could be easily exploited to call any Python function. That means it could call any system command using `os.system()`. Here is a trivial example:
 ```
 python -c 'import yaml; yaml.load("!!python/object/new:os.system [echo EXPLOIT!]")'
 ```
@@ -47,7 +47,7 @@ The current Loader choices are:
 
 * `FullLoader`
 
-  Loads the full YAML language. Avoids arbitrary code execution. This is currently (PyYAML 5.1) the default loader called by `yaml.load(input)` (after issuing the warning).
+  Loads the full YAML language. Avoids arbitrary code execution. This is currently (PyYAML 5.1+) the default loader called by `yaml.load(input)` (after issuing the warning).
   > **WARNING**: As of pyyaml-5.3.1 there are still trivial exploits. Do not use this on untrusted data for now.
 
 * `UnsafeLoader` (also called `Loader` for backwards compatability)
