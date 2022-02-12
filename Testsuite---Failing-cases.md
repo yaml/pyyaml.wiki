@@ -104,7 +104,7 @@
 ### Question mark in flow
 https://matrix.yaml.info/details/JR7V.html#py-pyyaml-event
 
-### ...
+### Tags
 https://matrix.yaml.info/details/WZ62.html#py-pyyaml-event (`!!str,` comma is part of the tab, tina fixed this in libyaml)
 
 ## Invalid
@@ -148,3 +148,6 @@ https://matrix.yaml.info/details/WZ62.html#py-pyyaml-event (`!!str,` comma is pa
 * https://matrix.yaml.info/details/Y79Y:003.html#c-libyaml-event
 
 ## pyyaml only
+
+### Tags
+* https://matrix.yaml.info/details/U99R.html#py-pyyaml-event `!!str,`
