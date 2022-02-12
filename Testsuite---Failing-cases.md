@@ -106,3 +106,32 @@ https://matrix.yaml.info/details/JR7V.html#py-pyyaml-event
 
 ### ...
 https://matrix.yaml.info/details/WZ62.html#py-pyyaml-event (`!!str,` comma is part of the tab, tina fixed this in libyaml)
+
+## Invalid
+
+## libyaml+pyyaml
+
+### Preceding empty lines in block scalars
+* https://matrix.yaml.info/details/S98Z.html
+
+### Comment without space
+* https://matrix.yaml.info/details/SU5Z.html
+* https://matrix.yaml.info/details/CVW2.html
+* https://matrix.yaml.info/details/9JBA.html
+
+### Hyphen in flow
+* https://matrix.yaml.info/details/YJV2.html
+* https://matrix.yaml.info/details/G5U8.html
+
+### Directives
+* https://matrix.yaml.info/details/MUS6:01.html
+* https://matrix.yaml.info/details/EB22.html
+* https://matrix.yaml.info/details/9HCY.html
+* https://matrix.yaml.info/details/RHX7.html
+
+### Tabs
+* https://matrix.yaml.info/details/DK95:01.html
+
+### Missing indent for flow
+* https://matrix.yaml.info/details/9C9N.html
+* https://matrix.yaml.info/details/QB6E.html
