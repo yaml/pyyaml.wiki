@@ -11,6 +11,7 @@
 * https://matrix.yaml.info/details/SM9W:01.html (TODO needs empty-key tag)
 * https://matrix.yaml.info/details/FRK4.html
 * https://matrix.yaml.info/details/S3PD.html
+* https://matrix.yaml.info/details/UKK6:00.html
 
 ### allowed characters in aliases
 * https://matrix.yaml.info/details/W5VH.html
@@ -46,10 +47,19 @@
 ### Tabs
 * https://matrix.yaml.info/details/A2M4.html
 * https://matrix.yaml.info/details/6BCT.html
-
+* https://matrix.yaml.info/details/Q5MG.html
+* https://matrix.yaml.info/details/6CA3.html
+* https://matrix.yaml.info/details/Y79Y:010.html
+* https://matrix.yaml.info/details/DK95:00.html
+* https://matrix.yaml.info/details/DK95:03.html
+* https://matrix.yaml.info/details/DK95:04.html (libyaml slightly different error message `Parse error: found a tab character that violates indentation`)
 
 ### ...
 * https://matrix.yaml.info/details/652Z.html
 * https://matrix.yaml.info/details/HM87:01.html
 * https://matrix.yaml.info/details/UT92.html
-
+* https://matrix.yaml.info/details/W4TN.html
+* https://matrix.yaml.info/details/L24T:01.html
+* https://matrix.yaml.info/details/JEF9:02.html
+* https://matrix.yaml.info/details/FP8R.html
+* https://matrix.yaml.info/details/DK3J.html
