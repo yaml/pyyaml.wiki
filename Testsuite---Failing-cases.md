@@ -84,7 +84,7 @@
 
 ## pyyaml only
 
-### Direcives
+### Directives
 * https://matrix.yaml.info/details/MUS6:03.html#py-pyyaml-event
 
 ### Tabs inside plain
@@ -102,7 +102,7 @@
 * https://matrix.yaml.info/details/DC7X.html#py-pyyaml-event
 
 ### Question mark in flow
-https://matrix.yaml.info/details/JR7V.html#py-pyyaml-event
+https://matrix.yaml.info/details/JR7V.html#py-pyyaml-event https://github.com/yaml/pyyaml/issues/128
 
 ### Tags
 https://matrix.yaml.info/details/WZ62.html#py-pyyaml-event (`!!str,` comma is part of the tab, tina fixed this in libyaml)
