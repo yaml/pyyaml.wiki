@@ -1,0 +1,55 @@
+# Valid
+## libyaml+pyyaml
+
+### empty-key
+* https://matrix.yaml.info/details/6M2F.html
+* https://matrix.yaml.info/details/2JQS.html
+* https://matrix.yaml.info/details/NHX8.html
+* https://matrix.yaml.info/details/CFD4.html
+* https://matrix.yaml.info/details/NKF9.html
+* https://matrix.yaml.info/details/M2N8:00.html
+* https://matrix.yaml.info/details/SM9W:01.html (TODO needs empty-key tag)
+* https://matrix.yaml.info/details/FRK4.html
+* https://matrix.yaml.info/details/S3PD.html
+
+### allowed characters in aliases
+* https://matrix.yaml.info/details/W5VH.html
+* https://matrix.yaml.info/details/Y2GN.html (colon)
+* https://matrix.yaml.info/details/8XYN.html (unicode)
+* https://matrix.yaml.info/details/2SXE.html (colon)
+
+### Bare document after document end marker
+* https://matrix.yaml.info/details/7Z25.html
+
+### Flow mapping keys on multiple lines
+* https://matrix.yaml.info/details/K3WX.html
+* https://matrix.yaml.info/details/5MUD.html
+* https://matrix.yaml.info/details/VJP3:01.html
+* https://matrix.yaml.info/details/4MUZ:00.html
+* https://matrix.yaml.info/details/4MUZ:01.html
+* https://matrix.yaml.info/details/4MUZ:02.html
+* https://matrix.yaml.info/details/9SA2.html
+* https://matrix.yaml.info/details/NJ66.html
+
+
+### Flow mapping/sequence value starting with a colon
+* https://matrix.yaml.info/details/5T43.html
+* https://matrix.yaml.info/details/58MP.html
+* https://matrix.yaml.info/details/HM87:00.html
+* https://matrix.yaml.info/details/DBG4.html
+
+### empty docs
+* https://matrix.yaml.info/details/QT73.html
+* https://matrix.yaml.info/details/HWV9.html
+* https://matrix.yaml.info/details/M7A3.html
+
+### Tabs
+* https://matrix.yaml.info/details/A2M4.html
+* https://matrix.yaml.info/details/6BCT.html
+
+
+### ...
+* https://matrix.yaml.info/details/652Z.html
+* https://matrix.yaml.info/details/HM87:01.html
+* https://matrix.yaml.info/details/UT92.html
+
