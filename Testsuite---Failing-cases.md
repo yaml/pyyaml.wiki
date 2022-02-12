@@ -63,3 +63,23 @@
 * https://matrix.yaml.info/details/JEF9:02.html
 * https://matrix.yaml.info/details/FP8R.html
 * https://matrix.yaml.info/details/DK3J.html
+
+## libyaml only
+
+### Directives
+* https://matrix.yaml.info/details/MUS6:05.html#c-libyaml-event `found unknown directive name`
+* https://matrix.yaml.info/details/MUS6:06.html#c-libyaml-event `found unknown directive name`
+* https://matrix.yaml.info/details/6LVF.html#c-libyaml-event `found unknown directive name`
+* https://matrix.yaml.info/details/2LFX.html#c-libyaml-event `found unknown directive name`
+* https://matrix.yaml.info/details/BEC7.html#c-libyaml-event `found incompatible YAML document` (1.3)
+
+### Tabs in block scalars
+* https://matrix.yaml.info/details/96NN:00.html#c-libyaml-event
+* https://matrix.yaml.info/details/96NN:01.html#c-libyaml-event
+* https://matrix.yaml.info/details/R4YG.html#c-libyaml-event
+* https://matrix.yaml.info/details/Y79Y:001.html#c-libyaml-event
+
+### ...
+* https://matrix.yaml.info/details/4ABK.html#c-libyaml-event
+
+## pyyaml only
