@@ -135,3 +135,16 @@ https://matrix.yaml.info/details/WZ62.html#py-pyyaml-event (`!!str,` comma is pa
 ### Missing indent for flow
 * https://matrix.yaml.info/details/9C9N.html
 * https://matrix.yaml.info/details/QB6E.html
+
+## libyaml only
+
+### Comment without space
+* https://matrix.yaml.info/details/X4QW.html#c-libyaml-event (`>#`)
+
+### Directives
+* https://matrix.yaml.info/details/MUS6:00.html#c-libyaml-event `%YAML 1.1#...`
+
+### Tabs
+* https://matrix.yaml.info/details/Y79Y:003.html#c-libyaml-event
+
+## pyyaml only
