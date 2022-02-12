@@ -105,7 +105,7 @@
 https://matrix.yaml.info/details/JR7V.html#py-pyyaml-event https://github.com/yaml/pyyaml/issues/128
 
 ### Tags
-https://matrix.yaml.info/details/WZ62.html#py-pyyaml-event (`!!str,` comma is part of the tab, tina fixed this in libyaml)
+https://matrix.yaml.info/details/WZ62.html#py-pyyaml-event (`!!str,` comma is parsed as part of the tag, tina fixed this in libyaml)
 
 ## Invalid
 
