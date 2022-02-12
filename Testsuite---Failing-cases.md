@@ -83,3 +83,26 @@
 * https://matrix.yaml.info/details/4ABK.html#c-libyaml-event
 
 ## pyyaml only
+
+### Direcives
+* https://matrix.yaml.info/details/MUS6:03.html#py-pyyaml-event
+
+### Tabs inside plain
+* https://matrix.yaml.info/details/UV7Q.html#py-pyyaml-event
+* https://matrix.yaml.info/details/NB6Z.html#py-pyyaml-event
+* https://matrix.yaml.info/details/HS5T.html#py-pyyaml-event
+
+### Tabs
+* https://matrix.yaml.info/details/J3BT.html#py-pyyaml-event
+* https://matrix.yaml.info/details/6HB6.html#py-pyyaml-event
+* https://matrix.yaml.info/details/K54U.html#py-pyyaml-event
+* https://matrix.yaml.info/details/Y79Y:002.html#py-pyyaml-event
+* https://matrix.yaml.info/details/DK95:05.html#py-pyyaml-event
+* https://matrix.yaml.info/details/DK95:07.html#py-pyyaml-event
+* https://matrix.yaml.info/details/DC7X.html#py-pyyaml-event
+
+### Question mark in flow
+https://matrix.yaml.info/details/JR7V.html#py-pyyaml-event
+
+### ...
+https://matrix.yaml.info/details/WZ62.html#py-pyyaml-event (`!!str,` comma is part of the tab, tina fixed this in libyaml)
